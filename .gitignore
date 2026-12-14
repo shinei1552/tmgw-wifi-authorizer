@@ -1,0 +1,6 @@
+# 実行時に作られる状態ファイル（ID / パスワードのハッシュを含むのでコミットしない）
+tmgw_state.json
+tmgw_state.tmp
+
+__pycache__/
+*.pyc
